@@ -1,7 +1,7 @@
 # pg-18-partman-timescale
 # PostgreSQL 18 with TimescaleDB and pg_partman for time-series and partitioned data workloads
 
-FROM postgres:18-bookworm
+FROM postgres:19-bookworm
 
 LABEL maintainer="Darren"
 LABEL description="PostgreSQL 18 with TimescaleDB and pg_partman"
